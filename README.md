@@ -3,6 +3,8 @@
 
 ### Cloud and DevOps Engineer in the Making
 
+🌐 **Live Portfolio:** [Visit My Portfolio](https://pushkar-khollam.netlify.app/)
+
 **AWS | Linux | Computer Networking | Docker | Kubernetes | Git and GitHub**
 
 ---
@@ -37,7 +39,7 @@ My focus is on developing strong hands-on skills in AWS infrastructure, networki
 | 💼 Career Focus | Cloud &amp; DevOps Engineering |
 | ☁️ Cloud Platform | Amazon Web Services |
 | 🐧 Operating System | Linux / Ubuntu |
-| 🌐 Portfolio | [Visit Website](https://puhskar-khollam.netlify.app/) |
+| 🌐 Portfolio | [Visit Website](https://pushkar-khollam.netlify.app/) |
 
 ## 📄 My Resume
 
@@ -185,7 +187,7 @@ Developed a Zoo Management System as a software development project to organize 
 
 <div align="center">
 
-<a href="https://puhskar-khollam.netlify.app/">
+<a href="https://pushkar-khollam.netlify.app/">
 <img src="https://img.shields.io/badge/EXPLORE-MY_PORTFOLIO-F59E0B?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" alt="Portfolio Website">
 </a>
 
@@ -274,7 +276,7 @@ The following visual icons represent the cloud services and technologies I have 
 <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white">
 </a>
 
-<a href="https://puhskar-khollam.netlify.app/">
+<a href="https://pushkar-khollam.netlify.app/">
 <img src="https://img.shields.io/badge/Portfolio-Visit-F59E0B?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white">
 </a>
 
