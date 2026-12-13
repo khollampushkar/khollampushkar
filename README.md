@@ -39,8 +39,6 @@ My focus is on developing strong hands-on skills in AWS infrastructure, networki
 | 🐧 Operating System | Linux / Ubuntu |
 | 🌐 Portfolio | [Visit Website](https://puhskar-khollam.netlify.app/) |
 | 📄 Resume |<a href="./Pushkar_Khollam_Cloud_DevOps_Resume.docx">
-<img src="https://img.shields.io/badge/Resume-Download-F59E0B?style=for-the-badge&amp;logo=microsoftword&amp;logoColor=white" alt="Download Resume">
-</a>
 
 ---
 
