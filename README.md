@@ -41,7 +41,7 @@ My focus is on developing strong hands-on skills in AWS infrastructure, networki
 
 ## 📄 My Resume
 
-[![View Resume](https://img.shields.io/badge/View-My_Resume-blue?style=for-the-badge&logo=adobeacrobatreader)](./Pushkar_Khollam_Cloud_DevOps_Resume.pdf)
+[![View Resume](https://img.shields.io/badge/View-My_Resume-blue?style=for-the-badge)](./Pushkar_Khollam_Cloud_DevOps_Resume.pdf)
 
 ---
 
